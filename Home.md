@@ -23,7 +23,7 @@ Then, based on your generated build files, run the build and install. There is n
 
 ### Creating / updating a piece of software
 
-See [EnableASWF.cmake](https://github.com/kdt3rd/build-util/samples/lib_project/cmake/EnableASWF.cmake) in one of the sample projects for a sample cmake file you can include in your project and then in the top level [CMakeLists.txt](https://github.com/kdt3rd/build-util/samples/lib_project/CMakeLists.txt) to see how it is included. This should find and include the top level config file.
+See [EnableASWF.cmake](https://github.com/kdt3rd/build-util/blob/master/samples/lib_project/cmake/EnableASWF.cmake) in one of the sample projects for a sample cmake file you can include in your project and then in the top level [CMakeLists.txt](https://github.com/kdt3rd/build-util/blob/master/samples/lib_project/CMakeLists.txt) to see how it is included. This should find and include the top level config file.
 
 ### Working with projects that use this stuff
 
