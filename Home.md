@@ -9,13 +9,13 @@
 
 If you are lucky enough to be on a system with GNU make, you can run:
 
-  `make install prefix=/path/to/install`
+    make install prefix=/path/to/install
 
 If not, the makefile is not required, it is just a convenience wrapper. Instead you will want to do something like (obviously, the install prefix and appropriate generator should be selected)
 
-`mkdir release
-cd release
-cmake -DCMAKE_INSTALL_PREFIX=/path/to/install -DCMAKE_BUILD_TYPE=Release -G "Ninja" ..`
+    mkdir release
+    cd release
+    cmake -DCMAKE_INSTALL_PREFIX=/path/to/install -DCMAKE_BUILD_TYPE=Release -G "Ninja" ..
 
 Then, based on your generated build files, run the build and install. There is no real code to build, but there is a check target (`make check`) which adds some sanity checks against your version of cmake and system.
 
@@ -34,23 +34,24 @@ One of the core principles here is to not require an internet connection, so eve
 All the enclosed functions are included for use by including the top level file **ASWF.cmake**
 
 ### Setup
-[aswf_enable_doxygen]
-[aswf_add_install_library]
-[aswf_add_install_plugin]
-[aswf_add_install_executable]
+[aswf_enable_doxygen]  
+[aswf_add_install_library]  
+[aswf_add_install_plugin]  
+[aswf_add_install_executable]  
 
 ### VFX Platform Related
-[aswf_enable_vfx_platform]
-[aswf_add_vfx_install_library]
+[aswf_enable_vfx_platform]  
+[aswf_add_vfx_install_library]  
 
 ### Installation and packaging
-[aswf_setup_project_config_install]
-[aswf_enable_package]
+[aswf_setup_project_config_install]  
+[aswf_enable_package]  
 
 ### Utility
-[aswf_set_api_version]
-[aswf_set_so_version]
-[aswf_get_target_property_with_default]
-[aswf_create_libtool_file]
-[map_get]
-[map_set]
+[aswf_set_api_version]  
+[aswf_set_so_version]  
+[aswf_get_target_property_with_default]  
+[aswf_create_libtool_file]  
+[map_get]  
+[map_set]  
+
